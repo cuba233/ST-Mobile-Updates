@@ -2,10 +2,10 @@
   "schema": 1,
   "package": "com.stmobile.app.cloud",
   "base": 106,
-  "revision": 16,
+  "revision": 17,
   "filename": "latest.zip",
-  "size_bytes": 65614,
-  "sha256": "e70310706270dead5dbadfbaf376c73c707a21a50132b64fa7d8a55bf733be50",
-  "title": "P16 现实碰面与手机聊天",
-  "note": "新聊天选择现实或手机，职业相关地点支持刷新及手动修改；旧聊天直接继续，场景独立保存，无额外 AI 请求。累计 P01–P16。客户端以 ZIP 内已签名清单为准。"
+  "size_bytes": 77731,
+  "sha256": "3f52883179929e995c83a105dead6c77bf3204a478f4a04dc6d674cf5d6d945f",
+  "title": "P17 虚拟手机文字论坛",
+  "note": "30 位成年原创网友、30 篇初始纯文字帖子，发帖回帖、点赞收藏、好友、按需加入人物库、私聊及虚构见面场景。AI 仅手动调用。累计 P01–P17，以已签名清单为准。"
 }
