@@ -2,10 +2,10 @@
   "schema": 1,
   "package": "com.stmobile.app.cloud",
   "base": 106,
-  "revision": 20,
+  "revision": 21,
   "filename": "latest.zip",
-  "size_bytes": 88246,
-  "sha256": "ac7939cff249b509b6942be3b41f7c562188151d75d9ad04252b05ddbfc83d0b",
-  "title": "P20 虚拟手机通讯录",
-  "note": "整合现有论坛好友、最近手机私聊、虚构剧情约见；继续准确原手机会话，好友按需创建人物，原记录保留。累计 P01–P20，以已签名清单为准。"
+  "size_bytes": 93877,
+  "sha256": "72c1a3f56987ee22f12f87416978442e49179bcf730a66720cc829e8fd37a7ec",
+  "title": "P21 人物关系与论坛回帖",
+  "note": "每段故事独立的手动关系进展和历史、正常AI参考可选；30初始帖子均有回帖（35条原创），已有回帖保留；整理手机入口。累计 P01–P21，以已签名清单为准。"
 }
