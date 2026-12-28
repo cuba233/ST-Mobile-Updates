@@ -2,10 +2,10 @@
   "schema": 1,
   "package": "com.stmobile.app.cloud",
   "base": 106,
-  "revision": 10,
+  "revision": 11,
   "filename": "latest.zip",
-  "size_bytes": 46266,
-  "sha256": "7c1b9c86f947b361b43302872d4b6ac91b49133711d37d8596471c2109876dca",
-  "title": "P10 回复长度快捷切换",
-  "note": "累计 P01–P10。客户端以 ZIP 内已签名清单为准。"
+  "size_bytes": 47804,
+  "sha256": "6f98228e2fd03b97bc8698ca5aa6f0045d3869f14228047e7c62b12dd5201581",
+  "title": "P11 AI 剧情摘要",
+  "note": "手动生成、核对采用、确认保存；累计 P01–P11。客户端以 ZIP 内已签名清单为准。"
 }
