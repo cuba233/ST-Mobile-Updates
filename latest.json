@@ -2,10 +2,10 @@
   "schema": 1,
   "package": "com.stmobile.app.cloud",
   "base": 106,
-  "revision": 11,
+  "revision": 12,
   "filename": "latest.zip",
-  "size_bytes": 47804,
-  "sha256": "6f98228e2fd03b97bc8698ca5aa6f0045d3869f14228047e7c62b12dd5201581",
-  "title": "P11 AI 剧情摘要",
-  "note": "手动生成、核对采用、确认保存；累计 P01–P11。客户端以 ZIP 内已签名清单为准。"
+  "size_bytes": 51063,
+  "sha256": "e48dee7428eafd39a23e66bdf029c2275150f3f6bdb0870ff944e16c3ee6c704",
+  "title": "P12 剧情分支",
+  "note": "从选定消息创建独立剧情，原聊天保留；累计 P01–P12。客户端以 ZIP 内已签名清单为准。"
 }
