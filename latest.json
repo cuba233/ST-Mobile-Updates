@@ -2,10 +2,10 @@
   "schema": 1,
   "package": "com.stmobile.app.cloud",
   "base": 106,
-  "revision": 19,
+  "revision": 20,
   "filename": "latest.zip",
-  "size_bytes": 84477,
-  "sha256": "892e7823aa8cf769c1a101180147f110eebd2a3bcfe1af217054bbcd4cc44f51",
-  "title": "P19 论坛动态刷新",
-  "note": "手动一次 AI 请求生成3或5条不同成年虚构网友的新动态，版块选择、换一批网友；去重和完整校验，失败不发布，旧帖与收藏保留。累计 P01–P19，以已签名清单为准。"
+  "size_bytes": 88246,
+  "sha256": "ac7939cff249b509b6942be3b41f7c562188151d75d9ad04252b05ddbfc83d0b",
+  "title": "P20 虚拟手机通讯录",
+  "note": "整合现有论坛好友、最近手机私聊、虚构剧情约见；继续准确原手机会话，好友按需创建人物，原记录保留。累计 P01–P20，以已签名清单为准。"
 }
