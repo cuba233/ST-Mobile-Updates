@@ -2,10 +2,10 @@
   "schema": 1,
   "package": "com.stmobile.app.cloud",
   "base": 106,
-  "revision": 13,
+  "revision": 14,
   "filename": "latest.zip",
-  "size_bytes": 53766,
-  "sha256": "e6f3c268db59e81667dd354f4baeae9616949668de2c2ac21a66cfe2fe470204",
-  "title": "P13 人物快捷切换",
-  "note": "聊天顶部切换人物、搜索收藏，原会话独立保留；累计 P01–P13。客户端以 ZIP 内已签名清单为准。"
+  "size_bytes": 57491,
+  "sha256": "c8cf10a11494a49c45e65af383a5f929958a937c3fa30f1253405141c898f160",
+  "title": "P14 重要剧情收藏",
+  "note": "当前聊天独立收藏、搜索、跳到原消息、取消收藏，不额外调用 AI；累计 P01–P14。客户端以 ZIP 内已签名清单为准。"
 }
