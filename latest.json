@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "package": "com.stmobile.app.cloud",
+  "base": 106,
+  "revision": 10,
+  "filename": "latest.zip",
+  "size_bytes": 46266,
+  "sha256": "7c1b9c86f947b361b43302872d4b6ac91b49133711d37d8596471c2109876dca",
+  "title": "P10 回复长度快捷切换",
+  "note": "累计 P01–P10。客户端以 ZIP 内已签名清单为准。"
+}
