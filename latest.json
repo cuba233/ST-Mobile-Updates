@@ -2,10 +2,10 @@
   "schema": 1,
   "package": "com.stmobile.app.cloud",
   "base": 106,
-  "revision": 17,
+  "revision": 18,
   "filename": "latest.zip",
-  "size_bytes": 77731,
-  "sha256": "3f52883179929e995c83a105dead6c77bf3204a478f4a04dc6d674cf5d6d945f",
-  "title": "P17 虚拟手机文字论坛",
-  "note": "30 位成年原创网友、30 篇初始纯文字帖子，发帖回帖、点赞收藏、好友、按需加入人物库、私聊及虚构见面场景。AI 仅手动调用。累计 P01–P17，以已签名清单为准。"
+  "size_bytes": 81956,
+  "sha256": "b057f48cef0ce00a4cf9f036f52da841a40a1b64967fc2ba0e776973229a6fec",
+  "title": "P18 剧情约见记录",
+  "note": "论坛及聊天中记录虚构约见、剧情时间、地点及备注；待确认、已约好、已赴约、已取消。手动赴约回到对应原故事，不额外调用 AI。累计 P01–P18，以已签名清单为准。"
 }
