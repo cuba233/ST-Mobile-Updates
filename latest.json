@@ -2,10 +2,10 @@
   "schema": 1,
   "package": "com.stmobile.app.cloud",
   "base": 106,
-  "revision": 38,
+  "revision": 39,
   "filename": "latest.zip",
-  "size_bytes": 123174,
-  "sha256": "bd73e048ef30510367a4c2a5db933054a300e939981d8923ab2ef4f445bb67de",
-  "title": "P38 论坛顶部精简",
-  "note": "论坛分类改为紧凑版块选择器，搜索、热帖排序和发帖工具整齐排列，扩大帖子阅读区域，保留原功能及成年版块确认。累计 P01–P38。"
+  "size_bytes": 123612,
+  "sha256": "0ae86f8c3486af504ec11d117b7867e42c4702d2c93f329576edd2628fc4eac8",
+  "title": "P39 论坛浏览位置恢复",
+  "note": "本次运行内重新进入论坛时恢复上次标签、版块、搜索、排序、加载数量与阅读位置，通知直达帖子独立处理。累计 P01–P39。"
 }
