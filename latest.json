@@ -2,10 +2,10 @@
   "schema": 1,
   "package": "com.stmobile.app.cloud",
   "base": 106,
-  "revision": 21,
+  "revision": 22,
   "filename": "latest.zip",
-  "size_bytes": 93877,
-  "sha256": "72c1a3f56987ee22f12f87416978442e49179bcf730a66720cc829e8fd37a7ec",
-  "title": "P21 人物关系与论坛回帖",
-  "note": "每段故事独立的手动关系进展和历史、正常AI参考可选；30初始帖子均有回帖（35条原创），已有回帖保留；整理手机入口。累计 P01–P21，以已签名清单为准。"
+  "size_bytes": 96294,
+  "sha256": "d99d236253ee99db8335db2501c07238728ab7f2a2c46f2c4633e9511f64b911",
+  "title": "P22 虚拟手机消息中心",
+  "note": "查看实际论坛回帖、好友新帖和剧情约见状态；可标记已看、跳转来源，不增加模型调用。"
 }
