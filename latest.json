@@ -2,10 +2,10 @@
   "schema": 1,
   "package": "com.stmobile.app.cloud",
   "base": 106,
-  "revision": 45,
+  "revision": 46,
   "filename": "latest.zip",
-  "size_bytes": 127988,
-  "sha256": "ea59ccfff06064ce32e5dde2521037080fc3d467feee1dfd07debac73e932f4b",
-  "title": "P45 论坛回帖搜索",
-  "note": "帖子内可按关键词、昵称或楼层号搜索回帖，分页显示并跳回原文，不修改草稿、不请求 AI。累计 P01–P45。"
+  "size_bytes": 130856,
+  "sha256": "c2f797721c7bb3bd79362cb1c6a8c7dd87fc194148642fc085d53cf196f0cca5",
+  "title": "P46 人物衣着档案",
+  "note": "累计 P01–P46。新增每段单人剧情独立的衣服、鞋靴及配饰记录，可手动更新、关闭 AI 参考，与观察场景联动。"
 }
