@@ -2,10 +2,10 @@
   "schema": 1,
   "package": "com.stmobile.app.cloud",
   "base": 106,
-  "revision": 22,
+  "revision": 23,
   "filename": "latest.zip",
-  "size_bytes": 96294,
-  "sha256": "d99d236253ee99db8335db2501c07238728ab7f2a2c46f2c4633e9511f64b911",
-  "title": "P22 虚拟手机消息中心",
-  "note": "查看实际论坛回帖、好友新帖和剧情约见状态；可标记已看、跳转来源，不增加模型调用。"
+  "size_bytes": 100480,
+  "sha256": "c74435e584e0aed85aee938410a72618f57fe04bc0240e16732966ec3e9ad35e",
+  "title": "P23 人物风格与逐层返回",
+  "note": "每位人物单独设置语气和内心戏；论坛、虚拟手机及约见支持右缘左滑逐层返回。"
 }
