@@ -2,10 +2,10 @@
   "schema": 1,
   "package": "com.stmobile.app.cloud",
   "base": 106,
-  "revision": 44,
+  "revision": 45,
   "filename": "latest.zip",
-  "size_bytes": 126933,
-  "sha256": "8f90d5a98f5fdc6d5a3e2d64a9c26f967e81a364b35dc79064c78b6f9a4ada75",
-  "title": "P44 论坛长帖快捷导航",
-  "note": "帖子详情固定一行返回、回顶部、最新回帖、写回复按钮；有草稿时改为续写回复。定位不打开键盘、不改动原文，不请求 AI。累计 P01–P44。"
+  "size_bytes": 127988,
+  "sha256": "ea59ccfff06064ce32e5dde2521037080fc3d467feee1dfd07debac73e932f4b",
+  "title": "P45 论坛回帖搜索",
+  "note": "帖子内可按关键词、昵称或楼层号搜索回帖，分页显示并跳回原文，不修改草稿、不请求 AI。累计 P01–P45。"
 }
