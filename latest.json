@@ -2,10 +2,10 @@
   "schema": 1,
   "package": "com.stmobile.app.cloud",
   "base": 106,
-  "revision": 27,
+  "revision": 28,
   "filename": "latest.zip",
-  "size_bytes": 106163,
-  "sha256": "5d4eb02f3526cf00c7d441d0885c3669f2de2963892dbf6f49ee229c4870dfbe",
-  "title": "P27 聊天工具栏精简",
-  "note": "默认精简常用工具，更多工具展开全部原功能，记住显示模式；保留上下文提示、草稿和消息状态。累计P01-P27。"
+  "size_bytes": 107898,
+  "sha256": "737923a749b6053c247be97dcaa89ff2eab7877f985b175e5c3593e688cee578",
+  "title": "P28 自定义常用工具",
+  "note": "更多工具内自定义常驻按钮，支持论坛、手机、约见快捷入口，恢复默认及本机记住选择。累计P01-P28。"
 }
