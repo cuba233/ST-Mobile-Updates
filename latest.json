@@ -2,10 +2,10 @@
   "schema": 1,
   "package": "com.stmobile.app.cloud",
   "base": 106,
-  "revision": 28,
+  "revision": 29,
   "filename": "latest.zip",
-  "size_bytes": 107898,
-  "sha256": "737923a749b6053c247be97dcaa89ff2eab7877f985b175e5c3593e688cee578",
-  "title": "P28 自定义常用工具",
-  "note": "更多工具内自定义常驻按钮，支持论坛、手机、约见快捷入口，恢复默认及本机记住选择。累计P01-P28。"
+  "size_bytes": 109470,
+  "sha256": "3e33a01e309f43a427ce7f32d0c34a350d88729933f125aad3d26122e6a76808",
+  "title": "P29 输入快捷工具",
+  "note": "成对动作括号、对白引号、星号、场景备注、换行及新段落，保留输入与光标；默认折叠，可固定。累计P01-P29。"
 }
