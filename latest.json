@@ -2,10 +2,10 @@
   "schema": 1,
   "package": "com.stmobile.app.cloud",
   "base": 106,
-  "revision": 41,
+  "revision": 42,
   "filename": "latest.zip",
-  "size_bytes": 125348,
-  "sha256": "9782f3d0dc30f9b390c450a91936f1f49372a71a08fa6323e2f28b0d87b7b2d2",
-  "title": "P41 论坛本人编辑",
-  "note": "本人已发表的帖子和回帖可原位编辑，保留作者、发布时间、点赞、收藏和回复关联，不调用AI。累计 P01–P41。"
+  "size_bytes": 126279,
+  "sha256": "f9b85e995d1cb27a46da52299a14a8d75ce510eb0e880a5624c774f6947ad748",
+  "title": "P42 论坛草稿保留",
+  "note": "本次运行内自动暂存未发布的帖子和各自独立回帖草稿，返回或切换后恢复原文与定向回复，发布成功才清除。累计 P01–P42。"
 }
