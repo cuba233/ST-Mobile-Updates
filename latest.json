@@ -2,10 +2,10 @@
   "schema": 1,
   "package": "com.stmobile.app.cloud",
   "base": 106,
-  "revision": 32,
+  "revision": 33,
   "filename": "latest.zip",
-  "size_bytes": 116770,
-  "sha256": "819f9b79aa349fe7a751702b8cabe85c009848082c13bc8e2ea8efd89e1bacdd",
-  "title": "P32 当前剧情时间与地点",
-  "note": "剧情概览内手动确认时间及主角地点，可选随正常聊天参考、各故事独立、保存核验及清除。累计P01-P32。"
+  "size_bytes": 117601,
+  "sha256": "5e5f636c10e6b74c8432cb07589f89f5d199346e78e86b3edc97928d12f6e855",
+  "title": "聊天消息操作优化",
+  "note": "消息更多菜单自动换行，编辑时明确显示保存、取消、复制、删除等中文按钮，增加触控面积，保留原生功能。累计 P01–P33。"
 }
