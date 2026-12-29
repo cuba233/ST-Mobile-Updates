@@ -2,10 +2,10 @@
   "schema": 1,
   "package": "com.stmobile.app.cloud",
   "base": 106,
-  "revision": 43,
+  "revision": 44,
   "filename": "latest.zip",
-  "size_bytes": 126597,
-  "sha256": "e88e7dd27b0c8127907f5a66cdf0250a03dbf363cd0d25d890191338a4638b12",
-  "title": "P43 论坛草稿快捷入口",
-  "note": "发帖按钮提示继续发帖；帖子列表可直接续写未发回复，我的中增加未发回复筛选。本次运行内保留原草稿及定向回复，累计 P01–P43。"
+  "size_bytes": 126933,
+  "sha256": "8f90d5a98f5fdc6d5a3e2d64a9c26f967e81a364b35dc79064c78b6f9a4ada75",
+  "title": "P44 论坛长帖快捷导航",
+  "note": "帖子详情固定一行返回、回顶部、最新回帖、写回复按钮；有草稿时改为续写回复。定位不打开键盘、不改动原文，不请求 AI。累计 P01–P44。"
 }
