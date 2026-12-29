@@ -2,10 +2,10 @@
   "schema": 1,
   "package": "com.stmobile.app.cloud",
   "base": 106,
-  "revision": 33,
+  "revision": 34,
   "filename": "latest.zip",
-  "size_bytes": 117601,
-  "sha256": "5e5f636c10e6b74c8432cb07589f89f5d199346e78e86b3edc97928d12f6e855",
-  "title": "聊天消息操作优化",
-  "note": "消息更多菜单自动换行，编辑时明确显示保存、取消、复制、删除等中文按钮，增加触控面积，保留原生功能。累计 P01–P33。"
+  "size_bytes": 119148,
+  "sha256": "1541401489e73511ecac58b74bb39885712c04c861d85e1a73f4512c8b41cfae",
+  "title": "剧情场景切换",
+  "note": "更多工具新增前往地点，选择或输入目的地，选择到达后开始或描写前往过程；支持预览、追加草稿、主动发送，不自动修改已确认地点。累计 P01–P34。"
 }
