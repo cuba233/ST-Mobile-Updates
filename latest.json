@@ -2,10 +2,10 @@
   "schema": 1,
   "package": "com.stmobile.app.cloud",
   "base": 106,
-  "revision": 25,
+  "revision": 26,
   "filename": "latest.zip",
-  "size_bytes": 103839,
-  "sha256": "1f509a34f3c25a132f397a624b0a8c4111ba5f8bcd169a0f821bfb5f3c17d885",
-  "title": "P25 论坛定向回复",
-  "note": "可针对具体留言回复或请求 AI 网友回应，引用及定位原回帖，手机消息可直接定位对应回复。"
+  "size_bytes": 105452,
+  "sha256": "6ea62b3739f6b844e45a5a07f3a5e0ca6fd6a303ad53b87a76fe4febdf7bec96",
+  "title": "P26 聊天草稿暂存",
+  "note": "独立故事草稿，暂存后安全切换、取回未发送文字，保留副本；不调用AI。累计P01-P26。"
 }
