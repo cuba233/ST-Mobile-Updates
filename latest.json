@@ -2,10 +2,10 @@
   "schema": 1,
   "package": "com.stmobile.app.cloud",
   "base": 106,
-  "revision": 42,
+  "revision": 43,
   "filename": "latest.zip",
-  "size_bytes": 126279,
-  "sha256": "f9b85e995d1cb27a46da52299a14a8d75ce510eb0e880a5624c774f6947ad748",
-  "title": "P42 论坛草稿保留",
-  "note": "本次运行内自动暂存未发布的帖子和各自独立回帖草稿，返回或切换后恢复原文与定向回复，发布成功才清除。累计 P01–P42。"
+  "size_bytes": 126597,
+  "sha256": "e88e7dd27b0c8127907f5a66cdf0250a03dbf363cd0d25d890191338a4638b12",
+  "title": "P43 论坛草稿快捷入口",
+  "note": "发帖按钮提示继续发帖；帖子列表可直接续写未发回复，我的中增加未发回复筛选。本次运行内保留原草稿及定向回复，累计 P01–P43。"
 }
