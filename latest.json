@@ -2,10 +2,10 @@
   "schema": 1,
   "package": "com.stmobile.app.cloud",
   "base": 106,
-  "revision": 39,
+  "revision": 40,
   "filename": "latest.zip",
-  "size_bytes": 123612,
-  "sha256": "0ae86f8c3486af504ec11d117b7867e42c4702d2c93f329576edd2628fc4eac8",
-  "title": "P39 论坛浏览位置恢复",
-  "note": "本次运行内重新进入论坛时恢复上次标签、版块、搜索、排序、加载数量与阅读位置，通知直达帖子独立处理。累计 P01–P39。"
+  "size_bytes": 124003,
+  "sha256": "6b6a05d45e04bb3fbcd0195617da85ba679aac6319528497f9917d50e6a8d4d2",
+  "title": "P40 论坛我的帖子",
+  "note": "论坛收藏升级为我的，集中查看收藏、本人发表和本人参与回复的帖子，回复列表可定位本人最近的回帖。累计 P01–P40。"
 }
