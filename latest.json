@@ -2,10 +2,10 @@
   "schema": 1,
   "package": "com.stmobile.app.cloud",
   "base": 106,
-  "revision": 26,
+  "revision": 27,
   "filename": "latest.zip",
-  "size_bytes": 105452,
-  "sha256": "6ea62b3739f6b844e45a5a07f3a5e0ca6fd6a303ad53b87a76fe4febdf7bec96",
-  "title": "P26 聊天草稿暂存",
-  "note": "独立故事草稿，暂存后安全切换、取回未发送文字，保留副本；不调用AI。累计P01-P26。"
+  "size_bytes": 106163,
+  "sha256": "5d4eb02f3526cf00c7d441d0885c3669f2de2963892dbf6f49ee229c4870dfbe",
+  "title": "P27 聊天工具栏精简",
+  "note": "默认精简常用工具，更多工具展开全部原功能，记住显示模式；保留上下文提示、草稿和消息状态。累计P01-P27。"
 }
