@@ -2,10 +2,10 @@
   "schema": 1,
   "package": "com.stmobile.app.cloud",
   "base": 106,
-  "revision": 37,
+  "revision": 38,
   "filename": "latest.zip",
-  "size_bytes": 122556,
-  "sha256": "f5dd480b1b14ef77ef51fd445a9e2bcc04a20aa239a0a14a4e29365a936b8c9b",
-  "title": "P37 场景观察结果复用",
-  "note": "同一故事的剧情和模型未变时，关闭后重新打开观察窗口可直接复用上次有效描写，不重复调用 AI；手动刷新或剧情变化后重新生成。累计 P01–P37。"
+  "size_bytes": 123174,
+  "sha256": "bd73e048ef30510367a4c2a5db933054a300e939981d8923ab2ef4f445bb67de",
+  "title": "P38 论坛顶部精简",
+  "note": "论坛分类改为紧凑版块选择器，搜索、热帖排序和发帖工具整齐排列，扩大帖子阅读区域，保留原功能及成年版块确认。累计 P01–P38。"
 }
