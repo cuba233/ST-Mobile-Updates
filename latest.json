@@ -2,10 +2,10 @@
   "schema": 1,
   "package": "com.stmobile.app.cloud",
   "base": 106,
-  "revision": 29,
+  "revision": 30,
   "filename": "latest.zip",
-  "size_bytes": 109470,
-  "sha256": "3e33a01e309f43a427ce7f32d0c34a350d88729933f125aad3d26122e6a76808",
-  "title": "P29 输入快捷工具",
-  "note": "成对动作括号、对白引号、星号、场景备注、换行及新段落，保留输入与光标；默认折叠，可固定。累计P01-P29。"
+  "size_bytes": 111858,
+  "sha256": "804d5f142c43de2730b45f0ecc7241b1f22b45212f04fcae7641cbcf19781a07",
+  "title": "P30 观察当前场景",
+  "note": "观察整体、环境、在场人物、附近物品或自定义重点，区分手机和现实，保护草稿，只在主动发送后使用当前AI。累计P01-P30。"
 }
