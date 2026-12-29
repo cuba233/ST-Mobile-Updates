@@ -2,10 +2,10 @@
   "schema": 1,
   "package": "com.stmobile.app.cloud",
   "base": 106,
-  "revision": 24,
+  "revision": 25,
   "filename": "latest.zip",
-  "size_bytes": 102170,
-  "sha256": "dede607c56818945dc7556ab88ef55209ea9b497b85c885d2266df3a469fa3b4",
-  "title": "P24 论坛新帖附带回帖",
-  "note": "刷新三篇动态时可同批生成每帖一条网友短回复；仍为一次手动 AI 请求，回复失败不影响有效帖子。"
+  "size_bytes": 103839,
+  "sha256": "1f509a34f3c25a132f397a624b0a8c4111ba5f8bcd169a0f821bfb5f3c17d885",
+  "title": "P25 论坛定向回复",
+  "note": "可针对具体留言回复或请求 AI 网友回应，引用及定位原回帖，手机消息可直接定位对应回复。"
 }
