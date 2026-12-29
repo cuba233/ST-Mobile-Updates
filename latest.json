@@ -2,10 +2,10 @@
   "schema": 1,
   "package": "com.stmobile.app.cloud",
   "base": 106,
-  "revision": 36,
+  "revision": 37,
   "filename": "latest.zip",
-  "size_bytes": 122050,
-  "sha256": "0809eca6c530cef41fa9278698491983e62d286c4f9ae81d5dd90793b1355ce5",
-  "title": "P36 独立场景观察与论坛新版块",
-  "note": "观察场景改为独立 AI 文字弹窗，描述当前环境、人物衣着与鞋靴，不插入聊天；论坛新增成年交流独立版块。累计 P01–P36。"
+  "size_bytes": 122556,
+  "sha256": "f5dd480b1b14ef77ef51fd445a9e2bcc04a20aa239a0a14a4e29365a936b8c9b",
+  "title": "P37 场景观察结果复用",
+  "note": "同一故事的剧情和模型未变时，关闭后重新打开观察窗口可直接复用上次有效描写，不重复调用 AI；手动刷新或剧情变化后重新生成。累计 P01–P37。"
 }
