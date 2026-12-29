@@ -2,10 +2,10 @@
   "schema": 1,
   "package": "com.stmobile.app.cloud",
   "base": 106,
-  "revision": 30,
+  "revision": 31,
   "filename": "latest.zip",
-  "size_bytes": 111858,
-  "sha256": "804d5f142c43de2730b45f0ecc7241b1f22b45212f04fcae7641cbcf19781a07",
-  "title": "P30 观察当前场景",
-  "note": "观察整体、环境、在场人物、附近物品或自定义重点，区分手机和现实，保护草稿，只在主动发送后使用当前AI。累计P01-P30。"
+  "size_bytes": 114293,
+  "sha256": "eedeb132932eaf721f9935086004b73b9433db18c059d9ddf2810b4c0c0622cc",
+  "title": "P31 剧情概览",
+  "note": "集中查看当前故事的场景设定、最近时间跳转、关系、剧情记忆、约见及收藏，按故事隔离，不调用AI。累计P01-P31。"
 }
