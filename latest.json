@@ -2,10 +2,10 @@
   "schema": 1,
   "package": "com.stmobile.app.cloud",
   "base": 106,
-  "revision": 46,
+  "revision": 47,
   "filename": "latest.zip",
-  "size_bytes": 130856,
-  "sha256": "c2f797721c7bb3bd79362cb1c6a8c7dd87fc194148642fc085d53cf196f0cca5",
-  "title": "P46 人物衣着档案",
-  "note": "累计 P01–P46。新增每段单人剧情独立的衣服、鞋靴及配饰记录，可手动更新、关闭 AI 参考，与观察场景联动。"
+  "size_bytes": 132497,
+  "sha256": "b756516e0363911ad8d72e5086c18efe2500befb04b19ecfcb56e044b3591024",
+  "title": "P47 长聊天阅读保护",
+  "note": "累计 P01–P47。翻看旧聊天时保护阅读位置，新增回到最新消息按钮；正常阅读最新消息时继续跟随新回复。"
 }
