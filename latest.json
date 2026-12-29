@@ -2,10 +2,10 @@
   "schema": 1,
   "package": "com.stmobile.app.cloud",
   "base": 106,
-  "revision": 31,
+  "revision": 32,
   "filename": "latest.zip",
-  "size_bytes": 114293,
-  "sha256": "eedeb132932eaf721f9935086004b73b9433db18c059d9ddf2810b4c0c0622cc",
-  "title": "P31 剧情概览",
-  "note": "集中查看当前故事的场景设定、最近时间跳转、关系、剧情记忆、约见及收藏，按故事隔离，不调用AI。累计P01-P31。"
+  "size_bytes": 116770,
+  "sha256": "819f9b79aa349fe7a751702b8cabe85c009848082c13bc8e2ea8efd89e1bacdd",
+  "title": "P32 当前剧情时间与地点",
+  "note": "剧情概览内手动确认时间及主角地点，可选随正常聊天参考、各故事独立、保存核验及清除。累计P01-P32。"
 }
