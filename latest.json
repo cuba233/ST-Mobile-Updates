@@ -2,10 +2,10 @@
   "schema": 1,
   "package": "com.stmobile.app.cloud",
   "base": 106,
-  "revision": 35,
+  "revision": 36,
   "filename": "latest.zip",
-  "size_bytes": 120232,
-  "sha256": "9a00b7156ef096df29d199bd0623e5e9c488b17a31984738bc102b029358f05c",
-  "title": "长聊天快速定位",
-  "note": "聊天内搜索新增回到开头、回到最新及按消息序号精准跳转，旧消息分批加载；保留原关键词搜索及聊天草稿，不调用 AI。累计 P01–P35。"
+  "size_bytes": 122050,
+  "sha256": "0809eca6c530cef41fa9278698491983e62d286c4f9ae81d5dd90793b1355ce5",
+  "title": "P36 独立场景观察与论坛新版块",
+  "note": "观察场景改为独立 AI 文字弹窗，描述当前环境、人物衣着与鞋靴，不插入聊天；论坛新增成年交流独立版块。累计 P01–P36。"
 }
