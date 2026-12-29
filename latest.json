@@ -2,10 +2,10 @@
   "schema": 1,
   "package": "com.stmobile.app.cloud",
   "base": 106,
-  "revision": 47,
+  "revision": 48,
   "filename": "latest.zip",
-  "size_bytes": 132497,
-  "sha256": "b756516e0363911ad8d72e5086c18efe2500befb04b19ecfcb56e044b3591024",
-  "title": "P47 长聊天阅读保护",
-  "note": "累计 P01–P47。翻看旧聊天时保护阅读位置，新增回到最新消息按钮；正常阅读最新消息时继续跟随新回复。"
+  "size_bytes": 134837,
+  "sha256": "608059f56097734045d348a22a20f30889222d253a73d5c2b16d7d74a628256f",
+  "title": "P48 本地 AI 连接诊断",
+  "note": "累计 P01–P48。API 页面可检测内置 Gemma 和 PocketPal 的本机模型列表，区分未识别模型、连接状态、地址异常及检测超时，不发送聊天或切换云端。"
 }
