@@ -2,10 +2,10 @@
   "schema": 1,
   "package": "com.stmobile.app.cloud",
   "base": 106,
-  "revision": 23,
+  "revision": 24,
   "filename": "latest.zip",
-  "size_bytes": 100480,
-  "sha256": "c74435e584e0aed85aee938410a72618f57fe04bc0240e16732966ec3e9ad35e",
-  "title": "P23 人物风格与逐层返回",
-  "note": "每位人物单独设置语气和内心戏；论坛、虚拟手机及约见支持右缘左滑逐层返回。"
+  "size_bytes": 102170,
+  "sha256": "dede607c56818945dc7556ab88ef55209ea9b497b85c885d2266df3a469fa3b4",
+  "title": "P24 论坛新帖附带回帖",
+  "note": "刷新三篇动态时可同批生成每帖一条网友短回复；仍为一次手动 AI 请求，回复失败不影响有效帖子。"
 }
