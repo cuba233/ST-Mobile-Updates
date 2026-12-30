@@ -2,10 +2,10 @@
   "schema": 1,
   "package": "com.stmobile.app.cloud",
   "base": 106,
-  "revision": 53,
+  "revision": 54,
   "filename": "latest.zip",
-  "size_bytes": 145031,
-  "sha256": "fac5789759ab8d145fb2e9a23dca84c769d3fbcb34d992d7c80ead9ad7fd9612",
-  "title": "P53 多人同场互动",
-  "note": "累计 P01–P53：当前剧情可邀请人物库中最多3位访客，选择自然轮流、原角色或指定人物发言；保留原聊天，不新增AI请求。"
+  "size_bytes": 147099,
+  "sha256": "ad1e7f41012521c3bd83bb65e99f600b85674e1df1f60a80ac5136f366f22c32",
+  "title": "P54 人物关系网",
+  "note": "累计 P01–P54：每段剧情独立记录人物之间的邻居、朋友、同事等关系；当前多人同场时参考有关关系，不新增 AI 请求。"
 }
