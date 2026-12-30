@@ -2,10 +2,10 @@
   "schema": 1,
   "package": "com.stmobile.app.cloud",
   "base": 106,
-  "revision": 49,
+  "revision": 50,
   "filename": "latest.zip",
-  "size_bytes": 136325,
-  "sha256": "7347b2d869ea27127cecad3b882c037fe299f8d418f7ff00b009bea4becdb4d8",
-  "title": "P49 聊天阅读设置",
-  "note": "累计 P01–P49：聊天更多工具内可调整正文字号与行距，支持预览、保存及恢复主题默认；可设为常用工具，不调用 AI。"
+  "size_bytes": 137977,
+  "sha256": "7c7e059d3c929aebfbd05c33ae4c137f5230292c453ce2fbcec0f5e784342618",
+  "title": "P50 长回复折叠",
+  "note": "累计 P01–P50：长角色回复可手动收起和展开，搜索或收藏定位时自动展开，原文、聊天上下文不变，不调用 AI。"
 }
