@@ -2,10 +2,10 @@
   "schema": 1,
   "package": "com.stmobile.app.cloud",
   "base": 106,
-  "revision": 52,
+  "revision": 53,
   "filename": "latest.zip",
-  "size_bytes": 142312,
-  "sha256": "700b92ab89b56f6623b00f5ef7f2f7349f26d20945f60c1c8d9fcb3311991b52",
-  "title": "P52 剧情地点档案",
-  "note": "累计 P01–P52：每段剧情独立管理地点名称、环境布置与固定物品；聊天和观察仅参考相关地点，支持从前往地点选择已记录地点，不另发 AI 请求。"
+  "size_bytes": 145031,
+  "sha256": "fac5789759ab8d145fb2e9a23dca84c769d3fbcb34d992d7c80ead9ad7fd9612",
+  "title": "P53 多人同场互动",
+  "note": "累计 P01–P53：当前剧情可邀请人物库中最多3位访客，选择自然轮流、原角色或指定人物发言；保留原聊天，不新增AI请求。"
 }
