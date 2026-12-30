@@ -2,10 +2,10 @@
   "schema": 1,
   "package": "com.stmobile.app.cloud",
   "base": 106,
-  "revision": 51,
+  "revision": 52,
   "filename": "latest.zip",
-  "size_bytes": 139121,
-  "sha256": "aa4b3f6446046f79f52b1d0016d52aa9fda024cc9796976856de5544e6c912d1",
-  "title": "P51 论坛草稿恢复",
-  "note": "累计 P01–P51：论坛未发帖子与各帖回复草稿自动保存到本机，退出重开仍可续写，发布或清空后移除对应草稿；不自动发布，不调用 AI。"
+  "size_bytes": 142312,
+  "sha256": "700b92ab89b56f6623b00f5ef7f2f7349f26d20945f60c1c8d9fcb3311991b52",
+  "title": "P52 剧情地点档案",
+  "note": "累计 P01–P52：每段剧情独立管理地点名称、环境布置与固定物品；聊天和观察仅参考相关地点，支持从前往地点选择已记录地点，不另发 AI 请求。"
 }
