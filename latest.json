@@ -2,10 +2,10 @@
   "schema": 1,
   "package": "com.stmobile.app.cloud",
   "base": 106,
-  "revision": 50,
+  "revision": 51,
   "filename": "latest.zip",
-  "size_bytes": 137977,
-  "sha256": "7c7e059d3c929aebfbd05c33ae4c137f5230292c453ce2fbcec0f5e784342618",
-  "title": "P50 长回复折叠",
-  "note": "累计 P01–P50：长角色回复可手动收起和展开，搜索或收藏定位时自动展开，原文、聊天上下文不变，不调用 AI。"
+  "size_bytes": 139121,
+  "sha256": "aa4b3f6446046f79f52b1d0016d52aa9fda024cc9796976856de5544e6c912d1",
+  "title": "P51 论坛草稿恢复",
+  "note": "累计 P01–P51：论坛未发帖子与各帖回复草稿自动保存到本机，退出重开仍可续写，发布或清空后移除对应草稿；不自动发布，不调用 AI。"
 }
