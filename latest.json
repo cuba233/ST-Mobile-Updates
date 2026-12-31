@@ -2,10 +2,10 @@
   "schema": 1,
   "package": "com.stmobile.app.cloud",
   "base": 106,
-  "revision": 54,
+  "revision": 55,
   "filename": "latest.zip",
-  "size_bytes": 147099,
-  "sha256": "ad1e7f41012521c3bd83bb65e99f600b85674e1df1f60a80ac5136f366f22c32",
-  "title": "P54 人物关系网",
-  "note": "累计 P01–P54：每段剧情独立记录人物之间的邻居、朋友、同事等关系；当前多人同场时参考有关关系，不新增 AI 请求。"
+  "size_bytes": 148800,
+  "sha256": "1eabcf5ea535d69e9c7212a25cef08ed0bdae91891ad033c6f49ba1335777f91",
+  "title": "P55 人物日常档案",
+  "note": "累计 P01–P55：每段剧情独立记录人物职业、工作休息、平时作息与常去地点，聊天参考有关人物日常，不增加 AI 请求。"
 }
